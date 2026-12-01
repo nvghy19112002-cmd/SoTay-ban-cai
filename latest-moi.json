@@ -1,16 +1,17 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.0.6",
-  "versionCode": 6,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.0.6/NotesX-moi-0.0.6.apk",
-  "sha256": "954283118b8eb4407774692ff8f8b7948a8a0cddecf0230fcf0d2a8d15938020",
+  "version": "0.0.8",
+  "versionCode": 8,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.0.8/NotesX-moi-0.0.8.apk",
+  "sha256": "7e680e2b9d8a1f12a659016a80a090053018ac20dcb9b91b98e40959ef67565d",
   "notes": [
-    "Màn viết đầy đủ hơn: Tổng quan trang, mục lục, đánh dấu, kho giấy",
-    "Chọn vùng: khoanh, phóng, xoay, chép dán sang trang khác",
-    "Ghim tới 5 bút, thanh màu nhanh, giữ bút nắn hình, gạch để xoá, căn thẳng",
-    "Chế độ Đọc, Tập trung, chạm đúp phóng, kéo quá cuối thêm trang",
-    "Thư viện, thùng rác, sao lưu và Cài đặt",
-    "Sửa lỗi có thể mất nét khi kéo sang trang đọc lỗi"
+    "Mở nhiều sổ bằng thanh tab (tối đa 5)",
+    "Thanh công cụ mới: Chọn, Viết, Tẩy, Chèn, Dạy",
+    "thanh bút nổi trên giấy, chạm lại nút để thu",
+    "Bảng bút và bảng màu mới, chỉnh độ dày tự do",
+    "Hoàn tác và Làm lại nằm sát công cụ",
+    "Dạy: đồng hồ đếm ngược, gọi tên, danh sách lớp, ghi chú riêng, hiện từng bước",
+    "Chưa có chiếu TV"
   ],
-  "date": "2026-11-30"
+  "date": "2026-12-01"
 }
