@@ -1,17 +1,16 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.0.8",
-  "versionCode": 8,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.0.8/NotesX-moi-0.0.8.apk",
-  "sha256": "7e680e2b9d8a1f12a659016a80a090053018ac20dcb9b91b98e40959ef67565d",
+  "version": "0.0.9",
+  "versionCode": 9,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.0.9/NotesX-moi-0.0.9.apk",
+  "sha256": "ea771666efb7a526d246635b56439ade71cf5cf8316eb2d0d9d0bdb69ed4defb",
   "notes": [
-    "Mở nhiều sổ bằng thanh tab (tối đa 5)",
-    "Thanh công cụ mới: Chọn, Viết, Tẩy, Chèn, Dạy",
-    "thanh bút nổi trên giấy, chạm lại nút để thu",
-    "Bảng bút và bảng màu mới, chỉnh độ dày tự do",
-    "Hoàn tác và Làm lại nằm sát công cụ",
-    "Dạy: đồng hồ đếm ngược, gọi tên, danh sách lớp, ghi chú riêng, hiện từng bước",
-    "Chưa có chiếu TV"
+    "Dải dựng hình đổi theo bài (hình phẳng, không gian, đồ thị, bảng)",
+    "công cụ dính, Trung điểm hoạt động",
+    "khối 3D và thiết diện (phần tính)",
+    "ngăn chọn hình gom họ có Chóp S.ABCD dựng sẵn",
+    "biểu tượng hình vẽ lại",
+    "menu tròn cho nút bên bút (mặc định vẫn là tẩy)"
   ],
   "date": "2026-12-01"
 }
