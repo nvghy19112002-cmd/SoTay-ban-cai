@@ -1,17 +1,16 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.3",
-  "versionCode": 15,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.3/NotesX-moi-0.2.3.apk",
-  "sha256": "2ea347a8806a534f0cfed50b534d075e300f53d22601b30b1d1621ed7f503479",
+  "version": "0.2.4",
+  "versionCode": 16,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.4/NotesX-moi-0.2.4.apk",
+  "sha256": "7e114797cbed632a7f1c6a9f4d9d63522f8110bd2cf28cefd8e0005f0e9b2dae",
   "notes": [
-    "Chiếu TV hiện nét theo thời gian thực khi đang viết",
-    "nút Xoá nháp nổi phía trên",
-    "Chèn khoảng trống (bảng Chèn, Chỗ trống)",
-    "10 loại giấy mới và khổ A4/A5",
-    "thước, compa, ê-ke, đo độ",
-    "đồ thị và thẻ đồ thị",
-    "trục số, vectơ, đường tròn lượng giác, conic"
+    "Nét bút tròn đẹp: hết chân chữ m, n nhọn",
+    "Nét liền khít, không hở vạch",
+    "Đầu nét không phình",
+    "Đuôi bút lông theo cỡ nét, dấu thanh không mảnh hết",
+    "Nét mảnh nhạt đi thay vì lấm tấm",
+    "Nét đoán trước bám ngòi hơn khi đổi hướng"
   ],
   "date": "2026-12-03"
 }
