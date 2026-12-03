@@ -1,15 +1,17 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.2",
-  "versionCode": 14,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.2/NotesX-moi-0.2.2.apk",
-  "sha256": "7984e94a21479a360de5858c891b6cbb007e3427dd272f7888ecef8742737425",
+  "version": "0.2.3",
+  "versionCode": 15,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.3/NotesX-moi-0.2.3.apk",
+  "sha256": "2ea347a8806a534f0cfed50b534d075e300f53d22601b30b1d1621ed7f503479",
   "notes": [
-    "Bút viết mượt hơn: viền nét đang viết không còn chậm dần",
-    "dùng điểm dự đoán của Android 14",
-    "Nắn hình không báo và không nắn nhầm khi phóng to",
-    "PDF nét hơn, trình chiếu dựng theo cỡ TV",
-    "Thêm nút Bút laser trên thanh công cụ"
+    "Chiếu TV hiện nét theo thời gian thực khi đang viết",
+    "nút Xoá nháp nổi phía trên",
+    "Chèn khoảng trống (bảng Chèn, Chỗ trống)",
+    "10 loại giấy mới và khổ A4/A5",
+    "thước, compa, ê-ke, đo độ",
+    "đồ thị và thẻ đồ thị",
+    "trục số, vectơ, đường tròn lượng giác, conic"
   ],
   "date": "2026-12-03"
 }
