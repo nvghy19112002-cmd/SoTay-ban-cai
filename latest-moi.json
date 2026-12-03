@@ -1,12 +1,15 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.1",
-  "versionCode": 13,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.1/NotesX-moi-0.2.1.apk",
-  "sha256": "048b08182f147ad1d6d75b4079e8d6d23b57c534cdc5baf2f8da8fade04fc8fa",
+  "version": "0.2.2",
+  "versionCode": 14,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.2/NotesX-moi-0.2.2.apk",
+  "sha256": "7984e94a21479a360de5858c891b6cbb007e3427dd272f7888ecef8742737425",
   "notes": [
-    "Chạm ra ngoài vùng bảng công cụ thì bảng tự đóng",
-    "Lướt trang bằng ngón tay có đà trôi theo tay, mượt hơn"
+    "Bút viết mượt hơn: viền nét đang viết không còn chậm dần",
+    "dùng điểm dự đoán của Android 14",
+    "Nắn hình không báo và không nắn nhầm khi phóng to",
+    "PDF nét hơn, trình chiếu dựng theo cỡ TV",
+    "Thêm nút Bút laser trên thanh công cụ"
   ],
   "date": "2026-12-03"
 }
