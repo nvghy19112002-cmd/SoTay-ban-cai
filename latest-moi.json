@@ -1,17 +1,12 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.0",
-  "versionCode": 12,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.0/NotesX-moi-0.2.0.apk",
-  "sha256": "4eac88a21882356ed37a1ebd9526abcf14f3c48b985196c3472fea6b07fc303d",
+  "version": "0.2.1",
+  "versionCode": 13,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.1/NotesX-moi-0.2.1.apk",
+  "sha256": "048b08182f147ad1d6d75b4079e8d6d23b57c534cdc5baf2f8da8fade04fc8fa",
   "notes": [
-    "Giao diện mới: đầu xanh navy và thanh công cụ trắng một hàng, đồng bộ mọi màn (Thư viện, màn viết, Cài đặt, Dạy, Chiếu TV, Cắt ảnh, Thuộc tính)",
-    "Bìa sổ tự cập nhật khi thêm ảnh hay đổi trang PDF",
-    "Phóng hai ngón, mở trang PDF, khoanh tẩy và lưu trang nhiều nét nhẹ hơn",
-    "Phóng hình tròn cùng tâm thì bán kính to theo",
-    "Đề kín, xuất PDF và lưu khẩn cấp chắc chắn hơn",
-    "Cảnh báo về dữ liệu không còn bị thông báo khác che mất",
-    "Chạm nhầm bằng lòng bàn tay ít để lại nét rác hơn"
+    "Chạm ra ngoài vùng bảng công cụ thì bảng tự đóng",
+    "Lướt trang bằng ngón tay có đà trôi theo tay, mượt hơn"
   ],
   "date": "2026-12-03"
 }
