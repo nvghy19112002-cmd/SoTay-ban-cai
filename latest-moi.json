@@ -1,16 +1,12 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.4",
-  "versionCode": 16,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.4/NotesX-moi-0.2.4.apk",
-  "sha256": "7e114797cbed632a7f1c6a9f4d9d63522f8110bd2cf28cefd8e0005f0e9b2dae",
+  "version": "0.2.5",
+  "versionCode": 17,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.5/NotesX-moi-0.2.5.apk",
+  "sha256": "f3979b12e4182d2292a3bc6d62744b39c70039c83c82b01bcb5e11d6e07163de",
   "notes": [
-    "Nét bút tròn đẹp: hết chân chữ m, n nhọn",
-    "Nét liền khít, không hở vạch",
-    "Đầu nét không phình",
-    "Đuôi bút lông theo cỡ nét, dấu thanh không mảnh hết",
-    "Nét mảnh nhạt đi thay vì lấm tấm",
-    "Nét đoán trước bám ngòi hơn khi đổi hướng"
+    "Bút máy: phần nét đã viết không còn tự đổi dày mỏng khi viết tiếp (hết cảm giác nắn nét)",
+    "Viết nhanh qua góc gắt: đầu nét không vọt lố ra ngoài rồi co về"
   ],
   "date": "2026-12-03"
 }
