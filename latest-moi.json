@@ -1,12 +1,13 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.5",
-  "versionCode": 17,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.5/NotesX-moi-0.2.5.apk",
-  "sha256": "f3979b12e4182d2292a3bc6d62744b39c70039c83c82b01bcb5e11d6e07163de",
+  "version": "0.2.6",
+  "versionCode": 18,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.6/NotesX-moi-0.2.6.apk",
+  "sha256": "dd2284bb4bf822118f4ce0539f9ceb1899d525ac4b770c25690bf76bb65702f0",
   "notes": [
-    "Bút máy: phần nét đã viết không còn tự đổi dày mỏng khi viết tiếp (hết cảm giác nắn nét)",
-    "Viết nhanh qua góc gắt: đầu nét không vọt lố ra ngoài rồi co về"
+    "Bút máy: viết xong không còn bị nắn lại khi nhấc bút",
+    "Bút máy có nét đậm nét thanh rõ ràng, không còn giống bút bi",
+    "Các thanh chỉnh mức (độ mượt, cỡ tẩy, bút dạ quang, laser, băng che, cỡ chữ) kéo liên tục và hiện số thay vì 3 nấc"
   ],
-  "date": "2026-12-03"
+  "date": "2026-12-04"
 }
