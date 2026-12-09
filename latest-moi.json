@@ -1,13 +1,15 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.2.6",
-  "versionCode": 18,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.2.6/NotesX-moi-0.2.6.apk",
-  "sha256": "dd2284bb4bf822118f4ce0539f9ceb1899d525ac4b770c25690bf76bb65702f0",
+  "version": "0.3.0",
+  "versionCode": 20,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.0/NotesX-moi-0.3.0.apk",
+  "sha256": "cc4f7161d622fd5c67a69f24e07d2e9bd1a6a030327dd848db0717a83f5c7c83",
   "notes": [
-    "Bút máy: viết xong không còn bị nắn lại khi nhấc bút",
-    "Bút máy có nét đậm nét thanh rõ ràng, không còn giống bút bi",
-    "Các thanh chỉnh mức (độ mượt, cỡ tẩy, bút dạ quang, laser, băng che, cỡ chữ) kéo liên tục và hiện số thay vì 3 nấc"
+    "Bút tô miền: giữ yên bút trong hình kín để tô, có kiểu sọc và caro, bịt chỗ hở, tô cả trên đề PDF và ảnh chèn",
+    "Nền PDF hết nháy khi phóng to",
+    "Thước, ê-ke, đo độ, compa nằm ngay trên thanh công cụ",
+    "Trải hình khối",
+    "Sửa nhiều lỗi đồ thị, kho sổ hỏng và xuất tệp"
   ],
-  "date": "2026-12-04"
+  "date": "2026-12-09"
 }
