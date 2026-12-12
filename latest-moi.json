@@ -1,15 +1,17 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.0",
-  "versionCode": 20,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.0/NotesX-moi-0.3.0.apk",
-  "sha256": "cc4f7161d622fd5c67a69f24e07d2e9bd1a6a030327dd848db0717a83f5c7c83",
+  "version": "0.3.1",
+  "versionCode": 21,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.1/NotesX-moi-0.3.1.apk",
+  "sha256": "e7502c2cb39a54cc411972072cba2eb437b852f993c9bfc805880a7a70280924",
   "notes": [
-    "Bút tô miền: giữ yên bút trong hình kín để tô, có kiểu sọc và caro, bịt chỗ hở, tô cả trên đề PDF và ảnh chèn",
-    "Nền PDF hết nháy khi phóng to",
-    "Thước, ê-ke, đo độ, compa nằm ngay trên thanh công cụ",
-    "Trải hình khối",
-    "Sửa nhiều lỗi đồ thị, kho sổ hỏng và xuất tệp"
+    "Sao lưu: tự chép sổ kèm ảnh và PDF ra thư mục bạn chọn, khôi phục được",
+    "Sửa lỗi trang đã xoá có thể quay lại",
+    "Hình không gian: thiết diện, chiếu lên mặt phẳng, đo góc và khoảng cách, khối tròn xoay, nét khuất tự động",
+    "Một nút Hình học gọn hơn",
+    "Tên điểm không còn đè lên nét vẽ",
+    "Sửa hai hình chóp vẽ sai đáy",
+    "Sửa vài lỗi gây treo hoặc chớp hình"
   ],
-  "date": "2026-12-09"
+  "date": "2026-12-12"
 }
