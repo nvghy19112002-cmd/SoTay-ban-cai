@@ -1,17 +1,17 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.1",
-  "versionCode": 21,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.1/NotesX-moi-0.3.1.apk",
-  "sha256": "e7502c2cb39a54cc411972072cba2eb437b852f993c9bfc805880a7a70280924",
+  "version": "0.3.2",
+  "versionCode": 22,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.2/NotesX-moi-0.3.2.apk",
+  "sha256": "d996e1fbf375e6d49d1701218a775d0a98d8e292c190f50ba02ed7837e461d50",
   "notes": [
-    "Sao lưu: tự chép sổ kèm ảnh và PDF ra thư mục bạn chọn, khôi phục được",
-    "Sửa lỗi trang đã xoá có thể quay lại",
-    "Hình không gian: thiết diện, chiếu lên mặt phẳng, đo góc và khoảng cách, khối tròn xoay, nét khuất tự động",
-    "Một nút Hình học gọn hơn",
-    "Tên điểm không còn đè lên nét vẽ",
-    "Sửa hai hình chóp vẽ sai đáy",
-    "Sửa vài lỗi gây treo hoặc chớp hình"
+    "Hàng tab sổ mới: tab đang xem trắng, giữ lâu mở menu, kéo đổi chỗ",
+    "Hàng Toán ẩn được, bảng Toán mọc dưới nút tam giác, công tắc trong Cài đặt",
+    "Bảng bút gọn hai tầng, thanh độ dày, Tinh chỉnh riêng",
+    "Chạm 2 ngón hai lần để hoàn tác",
+    "Khoanh tròn rồi giữ bút để chọn (bật trong Cách viết)",
+    "Dạ quang tự kẻ thẳng",
+    "Thư viện và thanh chọn cải tiến, sửa nhiều lỗi nhỏ"
   ],
-  "date": "2026-12-12"
+  "date": "2026-12-16"
 }
