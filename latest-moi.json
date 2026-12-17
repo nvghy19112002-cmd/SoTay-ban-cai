@@ -1,17 +1,15 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.2",
-  "versionCode": 22,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.2/NotesX-moi-0.3.2.apk",
-  "sha256": "d996e1fbf375e6d49d1701218a775d0a98d8e292c190f50ba02ed7837e461d50",
+  "version": "0.3.4",
+  "versionCode": 24,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.4/NotesX-moi-0.3.4.apk",
+  "sha256": "6bb2b7de67b9dc4467716537fdcc340b4fdf10e7b4fe9e8e726624fd30af2c97",
   "notes": [
-    "Hàng tab sổ mới: tab đang xem trắng, giữ lâu mở menu, kéo đổi chỗ",
-    "Hàng Toán ẩn được, bảng Toán mọc dưới nút tam giác, công tắc trong Cài đặt",
-    "Bảng bút gọn hai tầng, thanh độ dày, Tinh chỉnh riêng",
-    "Chạm 2 ngón hai lần để hoàn tác",
-    "Khoanh tròn rồi giữ bút để chọn (bật trong Cách viết)",
-    "Dạ quang tự kẻ thẳng",
-    "Thư viện và thanh chọn cải tiến, sửa nhiều lỗi nhỏ"
+    "Nét bút máy và bút lông thon hai đầu giống GoodNotes, thêm thanh Độ nhọn đầu bút",
+    "thanh chọn nhẹ hơn khi kéo khung",
+    "Dựng hình: chạm chọn điểm hoặc cạnh rồi đổi màu, nét liền hoặc đứt, độ dày, xoá",
+    "xếp lại tên điểm cho khỏi đè nhau",
+    "sửa lỗi xoá điểm để sót tên"
   ],
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }
