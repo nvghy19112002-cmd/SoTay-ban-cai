@@ -1,15 +1,14 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.4",
-  "versionCode": 24,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.4/NotesX-moi-0.3.4.apk",
-  "sha256": "6bb2b7de67b9dc4467716537fdcc340b4fdf10e7b4fe9e8e726624fd30af2c97",
+  "version": "0.3.7",
+  "versionCode": 27,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.7/NotesX-moi-0.3.7.apk",
+  "sha256": "80ef02d774485a8d47d4ca7479966d9668daa4200c608a1846ae669be736b80d",
   "notes": [
-    "Nét bút máy và bút lông thon hai đầu giống GoodNotes, thêm thanh Độ nhọn đầu bút",
-    "thanh chọn nhẹ hơn khi kéo khung",
-    "Dựng hình: chạm chọn điểm hoặc cạnh rồi đổi màu, nét liền hoặc đứt, độ dày, xoá",
-    "xếp lại tên điểm cho khỏi đè nhau",
-    "sửa lỗi xoá điểm để sót tên"
+    "Bảng chọn tên sau khi dựng điểm không che hình, không che chính tên điểm",
+    "Ẩn gợi ý \"chạm điểm 1/3\" khi đang đặt tên",
+    "Tên điểm mới không dính tên hay chấm điểm cũ",
+    "Chọn lại đúng màu/nét/độ dày trong Dựng không thêm bước hoàn tác thừa"
   ],
-  "date": "2026-12-17"
+  "date": "2026-12-19"
 }
