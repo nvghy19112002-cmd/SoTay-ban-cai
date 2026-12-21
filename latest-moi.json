@@ -1,17 +1,14 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.9",
-  "versionCode": 29,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.9/NotesX-moi-0.3.9.apk",
-  "sha256": "3e93fa01d06a33743beec8dbecae0b4e9401e5feef0e6345f86f003fec18aee6",
+  "version": "0.3.10",
+  "versionCode": 30,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.10/NotesX-moi-0.3.10.apk",
+  "sha256": "2c6dccb32f30cf42140b67bb24d502ccb0da7a4c071aeda8b4473bf7e70e2eb7",
   "notes": [
-    "Xem cạnh bên thêm nguồn Link và nút Link trên thanh công cụ (mở máy tính Casio)",
-    "Quét tài liệu bằng bộ quét của Google (Chèn › Quét / chụp, hoặc Thư viện › Mới › Quét tài liệu)",
-    "Khoanh câu đề ở bên xem rồi đưa sang trang, chép hoặc kéo thả",
-    "Nắn dấu căn viết tay: viết √, giữ bút, kéo gạch trên",
-    "Xem cạnh bên: hết kẹt bút, khung không còn hụt đáy, khoanh đề từ PDF khổ ngang nét hơn",
-    "Nhập ảnh chụp màn hình giữ chữ không bị lem",
-    "Danh sách Gần đây không mất dữ liệu khi ghi lại và nhả quyền đọc PDF không còn dùng"
+    "Casio mở thành cửa sổ nổi: kéo, đổi cỡ, thu nhỏ thành bong bóng dính mép",
+    "Bảng Hình gọn hơn: hình vừa dùng chỉ còn chấm tròn nhỏ, không tự bật bàn phím, đặt hình xong không hiện lại bảng chọn",
+    "Bảng đặt tên điểm gọn và tự ẩn",
+    "Sửa lỗi nhỏ khi xoay máy hoặc đổi chế độ tối"
   ],
-  "date": "2026-12-20"
+  "date": "2026-12-21"
 }
