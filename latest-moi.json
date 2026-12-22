@@ -1,14 +1,16 @@
 {
   "id": "vn.sotaytoan.app.moi",
-  "version": "0.3.10",
-  "versionCode": 30,
-  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.10/NotesX-moi-0.3.10.apk",
-  "sha256": "2c6dccb32f30cf42140b67bb24d502ccb0da7a4c071aeda8b4473bf7e70e2eb7",
+  "version": "0.3.11",
+  "versionCode": 31,
+  "url": "https://github.com/nvghy19112002-cmd/SoTay-ban-cai/releases/download/moi-v0.3.11/NotesX-moi-0.3.11.apk",
+  "sha256": "464ca5609053f7f81ee4759f9021db2d296ea71894af7dd7aa76740fcd424c6b",
   "notes": [
-    "Casio mở thành cửa sổ nổi: kéo, đổi cỡ, thu nhỏ thành bong bóng dính mép",
-    "Bảng Hình gọn hơn: hình vừa dùng chỉ còn chấm tròn nhỏ, không tự bật bàn phím, đặt hình xong không hiện lại bảng chọn",
-    "Bảng đặt tên điểm gọn và tự ẩn",
-    "Sửa lỗi nhỏ khi xoay máy hoặc đổi chế độ tối"
+    "Thanh công cụ mới gọn đẹp hơn, chỉ còn một hàng, không nút nào bị cắt",
+    "Bút yêu thích thành chấm màu, máy dọc hiện đủ 6",
+    "Máy dọc: việc Toán và Casio gom vào nút Σ",
+    "Thêm trang, Xuất, số trang, Chỉ viết chuyển lên hàng tab",
+    "Sửa lỗi thanh cạnh bị mờ, chạm không ăn khi mở sổ",
+    "Sửa vài lỗi nhỏ của bút yêu thích và nút Toán"
   ],
-  "date": "2026-12-21"
+  "date": "2026-12-22"
 }
